@@ -20,5 +20,9 @@
 	"imports": {
 		"#lib": "./src/lib/index.js",
 		"#lib/*": "./src/lib/*"
+	},
+	"dependencies": {
+		"@fontsource/cormorant-garamond": "^5.3.0",
+		"@fontsource/dm-sans": "^5.3.0"
 	}
 }

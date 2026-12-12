@@ -1,6 +1,6 @@
 @font-face {
   font-family: "Inter";
-  src: url('/Inter-Regular.woff2') format('truetype');
+  src: url("/Inter-Regular.woff2") format("woff2");
   font-weight: 400;
   font-display: swap;
 }
@@ -40,10 +40,24 @@
   --secondary-background: #f3e8e6;
   --tertiary-background: #172639;
   --contact-background: #f8f5f0;
+
+  --contact-bg: #f7f4f0;
+  --navy: #1a2a40;
+  --rose: #b8607e;
+  --rose-dark: #a96375;
+  --gold: #b89a5e;
+  --text: #77787a;
 }
 
 body {
-  font-family: sans-serif;
+  display: flex;
+  flex-direction: column;
+  /* margin: 0 auto;
+  max-width: 1400px;
+  background-color: var(--background-primary);
+  color: var(--text-primary); */
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
 }
 
 a {

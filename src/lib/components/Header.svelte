@@ -1,5 +1,5 @@
 <script>
-  import logo from "#lib/assets/images/new-logo.png?enhanced"
+  import Logo from "#lib/assets/images/new-logo.png?enhanced"
 
   let menuOpen = $state(false)
 </script>
@@ -32,7 +32,7 @@
   </a>
 
   <a href="/">
-    <enhanced:img src={logo} alt="Website logo" />
+    <enhanced:img src={Logo} alt="Website logo" />
   </a>
 
   <nav class="menu" class:is-open={menuOpen} id="menu">
@@ -125,13 +125,13 @@
 
     /* Navigatie menu */
     .menu {
-      background-color: var(--secondary-background);
-      width: 10rem;
+      background-color: var(--background-primary);
+      width: 100vw;
       height: fit-content;
-      max-height: 100%;
+      height: 100%;
       display: flex;
       flex-direction: column;
-      translate: -102%;
+      translate: -100%;
       position: fixed;
       top: 0;
       left: 0;

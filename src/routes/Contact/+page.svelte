@@ -2,13 +2,13 @@
 </script>
 
 <main>
-  <p><span>06</span> - contact</p>
+  <p>Contact</p>
 
-  <h1>Een werk met <span>een verhaal?</span></h1>
+  <h2>Een werk met <span>een verhaal?</span></h2>
 
   <p>
     Voor opdrachten, cursussen, exposities en samenwerkingen: stuur gerust een
-    bericht. Ik denk graag met je mee
+    bericht. Ik denk graag met je mee.
   </p>
 
   <nav>
@@ -33,7 +33,7 @@
           ></path>
         </g></svg
       >
-      <p>Kezbanarslan@yahoo.com</p>
+      <p>kezbanarslan@yahoo.com</p>
     </a>
 
     <a href="mailto:Kezbanarslan@yahoo.com">
@@ -56,10 +56,99 @@
           ></path>
         </g></svg
       >
-      <p>+31 6 243 05 314</p>
+      <p>06 24 305 314</p>
     </a>
   </nav>
 </main>
 
 <style>
+  main {
+    background-color: var(--contact-bg);
+    padding: 0.5rem 1.75rem 4rem;
+
+    & > p:first-of-type {
+      display: flex;
+      gap: 1rem;
+      margin: 0 0 2.5rem;
+      font-size: 1.1rem;
+      color: var(--primary);
+
+      @media (min-width: 48rem) {
+        margin-bottom: 3.5rem;
+        font-size: 1.1rem;
+      }
+    }
+
+    h2 {
+      margin: 0 0 3rem;
+      font-style: italic;
+      font-size: 2.5rem;
+      line-height: 1.3;
+      text-wrap: balance;
+      font-weight: 500;
+      color: var(--secondary);
+
+      @media (min-width: 48rem) {
+        margin-bottom: 4rem;
+        font-size: 5rem;
+      }
+
+      span {
+        display: block;
+        color: var(--primary);
+      }
+    }
+
+    & > h2 + p {
+      margin: 0 0 2.5rem;
+      font-size: 1.25rem;
+      color: var(--text);
+      text-wrap: balance;
+
+      @media (min-width: 48rem) {
+        margin-bottom: 3rem;
+        font-size: 1.6rem;
+      }
+    }
+
+    nav {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+
+      @media (min-width: 48rem) {
+        flex-direction: row;
+        gap: 1.5rem 3rem;
+      }
+
+      a {
+        display: flex;
+        align-items: center;
+        gap: 1.25rem;
+        width: fit-content;
+        color: var(--primary);
+        transition: opacity 0.2s ease;
+
+        &:hover,
+        &:focus-visible {
+          opacity: 0.7;
+        }
+
+        p {
+          font-size: 1rem;
+          font-weight: 600;
+
+          @media (min-width: 48rem) {
+            font-size: 1.25rem;
+          }
+        }
+      }
+
+      @media (min-width: 48rem) {
+        display: flex;
+        margin: 0 auto;
+        padding: 5rem 3rem 6rem;
+      }
+    }
+  }
 </style>

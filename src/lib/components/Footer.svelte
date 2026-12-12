@@ -1,9 +1,9 @@
 <script>
-  import logo from "#lib/assets/images/footer-logo.png?enhanced";
+  import Logo from "#lib/assets/images/footer-logo.png?enhanced";
 </script>
 
 <footer>
-  <enhanced:img src={logo} alt="Footer logo" />
+  <enhanced:img src={Logo} alt="Footer logo" />
 
   <p class="tagline">Traditionele kunst met betekenis.</p>
 
@@ -72,7 +72,7 @@
     background-color: var(--tertiary-background);
     padding: 2.5rem var(--spacing-m) var(--spacing-xl);
     color: #a4adb8;
-    border-radius: 0 0 var(--border-radius-m) var(--border-radius-m);
+    /* border-radius: 0 0 var(--border-radius-m) var(--border-radius-m); */
 
     img {
       display: block;
